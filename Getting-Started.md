@@ -5,7 +5,7 @@
 
 ## Instalación
 
-* Clonar el repositorio: git clone https://github.com/tu-usuario/tu-repositorio.git
+* Clonar el repositorio: git clone https://github.com/Grupo-A1/MovieTrailers.git
 
 * Navegar al directorio del proyecto: cd tu-repositorio
 
