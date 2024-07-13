@@ -1,18 +1,18 @@
 ## # Requisitos Previos
 
-Node.js
-npm
+* Node.js
+* npm
 
 ## Instalación
 
 * Clonar el repositorio.
-```bash
-git clone https://github.com/tu-usuario/tu-repositorio.git
+
+- git clone https://github.com/tu-usuario/tu-repositorio.git
 
 * Navegar al directorio del proyecto.
-```bash
-cd tu-repositorio
+
+- cd tu-repositorio
 
 * Instalar las dependencias.}
-```bash
-npm install
+
+- npm install
