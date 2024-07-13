@@ -5,15 +5,11 @@ npm
 
 ## Instalación
 
-Clonar el repositorio.
-sh
-Copy code
+* Clonar el repositorio.
 git clone https://github.com/tu-usuario/tu-repositorio.git
-Navegar al directorio del proyecto.
-sh
-Copy code
+
+* Navegar al directorio del proyecto.
 cd tu-repositorio
-Instalar las dependencias.
-sh
-Copy code
+
+* Instalar las dependencias.
 npm install
