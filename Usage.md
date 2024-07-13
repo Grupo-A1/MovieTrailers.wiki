@@ -5,5 +5,4 @@
     ```
 - URL para acceder a la aplicación (por defecto `http://localhost:3000`).
 
-## Navegación por la Aplicación
-- Descripción de las principales secciones y características de la aplicación.
+
