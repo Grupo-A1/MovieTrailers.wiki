@@ -1,5 +1,3 @@
-# Contributing
-
 ## Guía para Contribuir
 - Pasos para clonar el repositorio y crear una nueva rama.
     ```sh
