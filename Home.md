@@ -1,4 +1,4 @@
-# Bienvenido a la Wiki de [Nombre del Proyecto]
+# Bienvenido a la Wiki de MovieTrailers
 
 ## Descripción
 MovieTrailers es una aplicación web construida con JavaScript y Express que permite a los usuarios buscar y ver trailers de películas. Utiliza la API de OMDb para obtener información detallada sobre las películas.
