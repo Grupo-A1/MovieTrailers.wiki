@@ -9,7 +9,6 @@ MovieTrailers es una aplicación web construida con JavaScript y Express que per
 - [API](https://github.com/Grupo-A1/MovieTrailers.git/wiki/API)
 - [Contributing](https://github.com/Grupo-A1/MovieTrailers.git/wiki/Contributing)
 - [Testing](https://github.com/Grupo-A1/MovieTrailers.git/wiki/Testing)
-- [FAQ](https://github.com/Grupo-A1/MovieTrailers.git/wiki/FAQ)
 - [License](https://github.com/Grupo-A1/MovieTrailers.git/wiki/License)
 
 
